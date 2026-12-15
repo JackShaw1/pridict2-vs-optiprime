@@ -1,0 +1,7 @@
+# Rebuilds every figure from the committed tables in data/processed/.
+# These are the versions the committed results were produced with (Python 3.14.2).
+numpy==2.3.4
+pandas==2.3.3
+scipy==1.17.1
+matplotlib==3.10.7
+torch==2.9.0

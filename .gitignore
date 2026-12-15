@@ -1,0 +1,31 @@
+# Python
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+
+# Refetched from UCSC as needed
+data/cache/
+
+# Pipeline intermediates, a few GB of them
+data/processed/benchmark_rows.csv
+data/processed/benchmark_scored.csv
+data/processed/benchmark_with_pridict.csv
+data/processed/pridict_batch_input.csv
+data/processed/pridict_score_input.csv
+data/processed/optiprime_input_*.csv
+data/processed/koeppel_target_contexts.json
+data/processed/deepprime_train.csv
+data/processed/ensembl_cache.json
+
+# Raw model output, rebuilt by the scoring scripts
+results/pridict_raw/
+results/pridict_scores_shards/
+results/pridict_scores.csv
+results/optiprime_*.csv
+results/nn_oof_predictions.csv
+
+# Manuscript drafts
+*.docx
+
+.DS_Store
